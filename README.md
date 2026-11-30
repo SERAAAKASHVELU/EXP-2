@@ -74,7 +74,8 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 **Figure 2:** Virtual Lab simulation – open circuit test
 
 ### B. Load test – simulation
-[Virtual Labs.pdf](https://github.com/user-attachments/files/35628544/Virtual.Labs.pdf)
+
+<img width="1157" height="818" alt="image" src="https://github.com/user-attachments/assets/099c48a7-e85d-4342-a6f1-6392b49710fd" />
 
 
 
