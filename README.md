@@ -2,7 +2,7 @@
 
 | **Name:** |V.SERA AAKASH | **Reg. No.:** |26018101 |
 |---|---|---|---|
-| **Date:** |30-11-2026 | **Batch / Section:** |26ODJ153 |
+| **Date:** |03-11-2026 | **Batch / Section:** |26ODJ153 |
 
 ---
 
